@@ -12,5 +12,5 @@ about:
   icon: https://avatars.githubusercontent.com/u/3299148?v=4
 source:
   project: https://github.com/awslabs/mcp
-  commit: 780e3f1d57c77f9c0b88279711c5b95e23cfb91d
+  commit: 7b69f2e6c651e48345456a879cc3159879694124
   directory: src/cdk-mcp-server
